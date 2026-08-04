@@ -1,0 +1,12 @@
+        <div class="card col-12 col-md-10" style="border:2px solid #0d6efd">
+          <div class="card-header d-flex bg-primary" style="justify-content:center;">
+            <h2 class="text-white">Paiement des frais scolaires</h2>
+          </div>
+          <div class="card-body">
+            
+         
+</div>
+
+
+          </div>
+        </div>

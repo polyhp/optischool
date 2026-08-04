@@ -1,0 +1,26 @@
+<?php
+// test_error.php à la racine
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+
+echo "Test PHP...<br>";
+
+// Test 1 : Session
+session_start();
+echo "Session OK<br>";
+
+// Test 2 : Inclusion bd.php
+try {
+    require_once "bd.php";
+    echo "BD.php OK<br>";
+} catch (Exception $e) {
+    echo "ERREUR bd.php: " . $e->getMessage() . "<br>";
+}
+
+// Test 3 : Connexion BD
+if (isset($db)) {
+    echo "Connexion BD OK<br>";
+} else {
+    echo "Pas de connexion BD<br>";
+}
+?>

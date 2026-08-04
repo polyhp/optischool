@@ -1,0 +1,1 @@
+<div class="alert alert-success" style="left:70%"><strong>Année courante : <?= $_SESSION['currentY']??'indefinie' ?></strong></div>

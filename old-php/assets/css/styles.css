@@ -1,0 +1,279 @@
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #2d815a; /* Couleur de fond des lignes impaires */
+}
+
+.table-striped tbody tr:nth-of-type(even) {
+    background-color: #694f4f; /* Couleur de fond des lignes paires */
+}
+
+
+.disabled-checkbox {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.fixed-width {
+    width: 300px !important; /* Ajustez la largeur selon vos besoins */
+}
+
+input,select{
+    border:1px solid grey !important;
+}
+.div{
+  border:1px solid blue !important;
+}
+
+.form-container {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8f9fa; /* Background color */
+}
+input{background-color:#e0f7fa}
+.niveau-item {
+    margin-bottom: 5px;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: none;
+}
+.tranche-fields {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.tranche-item {
+    margin-bottom: 5px;
+}
+.niveau-item label {
+    font-weight: bold;
+    color: #343a40; /* Text color */
+}
+.card-header {
+cursor: pointer;
+}
+.tranche-details {
+  display: none;
+}
+.card-header.active .tranche-details {
+  display: block;
+}
+.text-danger {
+    color: red;
+}
+
+.form-container {
+    display: none;
+    transition: height 0.5s ease;
+}
+.show-form {
+    display: block;
+}
+.imp
+{
+    background: red !important;
+}
+div.cardPresence {
+    min-width: 600px;
+}
+
+.form-container, #editModal {
+    display: none;
+}
+.show-form {
+    display: block;
+}
+
+.progress {  
+    border: none; 
+    height: 40px;
+    font-size: 2rem 
+}  
+
+.progress-bar {  
+    border: none;  
+}
+
+.presence {
+     border-bottom-right-radius: 2px !important; 
+     border-top-right-radius: 2px !important; 
+}
+
+.absence {
+    border-bottom-left-radius: 2px !important; 
+    border-top-left-radius: 2px !important; 
+}
+
+/* Positionnement de la case à cocher sur le bord */
+input[type="checkbox"] #multiPaiementCheckbox {
+  display: none; /* Masque la case à cocher réelle */
+}
+
+/* Le conteneur pour créer un toggle stylisé */
+.toggle {
+  position: relative;
+  width: 55px;
+  height: 25px;
+}
+
+/* Le "slider" qui apparait comme le bouton de bascule */
+.toggle .slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 30px;
+  transition: background-color 0.3s;
+}
+
+/* Le petit bouton du toggle */
+.toggle .slider:before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: white;
+  transition: transform 0.3s;
+}
+
+/* Quand la case est cochée, on fait basculer le bouton et on change la couleur */
+input[type="checkbox"]:checked + .slider {
+  background-color: #4CAF50;
+}
+
+input[type="checkbox"]:checked + .slider:before {
+  transform: translateX(30px); /* Déplace le bouton vers la droite */
+}
+
+
+/* Forcer le placement de la liste des résultats en bas */
+.choices__list {
+    overflow-y: auto;  /* Ajouter une barre de défilement si nécessaire */
+}
+
+/* Optionnel : personnaliser le style des résultats */
+.choices__item {
+    cursor: pointer;
+}
+
+.choices__item--selectable {
+    background-color: #f4f4f4;
+}
+
+.choices__item--highlighted {
+    background-color: #007bff;
+    color: white;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+    /* Styles pour les téléphones Android */
+    body {
+        background-color: rgb(233, 221, 214);    }
+
+    .searchStud{
+        display: block !important;
+        justify-content:center;
+    }
+    div.cardPresence {
+        max-width: 500px;
+        min-width:100px;
+    }
+    .progress {  
+        border: none; 
+        height: 30px;
+        font-size: 20px
+    } 
+    .signAbd {
+        margin-left: 25%;
+    }
+
+         .form-group {
+        flex-direction: column; /* Change la direction des éléments pour les empiler sur les petits écrans */
+        align-items: flex-start; /* Aligne les éléments à gauche */
+    }
+
+    .form-group label {
+        margin-bottom: 10px; /* Ajoute un petit espace entre les éléments */
+    }
+
+    /* Ajuste le bouton "Paiement multiple" */
+    .form-group h3 {
+        font-size: 1rem; /* Taille plus petite pour le texte */
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    /* Ajuste la zone de texte du toggle "Cochez si ancien" */
+    .form-group .d-flex {
+        flex-direction: column; /* Aligne le texte et le toggle verticalement */
+        align-items: flex-start; /* Alignement à gauche */
+        padding: 10px 0; /* Réduit le padding */
+    }
+
+    .form-group .toggle {
+        margin-top: 5px; /* Ajoute un petit espace au-dessus du toggle */
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    /* Styles pour les tablettes */
+    body {
+        background-color: rgb(199, 194, 199);
+    }
+
+    .searchStud{
+        display: block !important;
+        justify-content:center
+    }
+    div.cardPresence {
+        max-width: 800px;
+        min-width:200px;
+    }
+    .progress {  
+        border: none; 
+        height: 30px;
+        font-size: 20px
+    }
+    .signAbd {
+        margin-left: 25%;
+    }
+
+             .form-group {
+        flex-direction: column; /* Change la direction des éléments pour les empiler sur les petits écrans */
+        align-items: flex-start; /* Aligne les éléments à gauche */
+    }
+
+    .form-group label {
+        margin-bottom: 10px; /* Ajoute un petit espace entre les éléments */
+    }
+
+    /* Ajuste le bouton "Paiement multiple" */
+    .form-group h3 {
+        font-size: 1rem; /* Taille plus petite pour le texte */
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    /* Ajuste la zone de texte du toggle "Cochez si ancien" */
+    .form-group .d-flex {
+        flex-direction: column; /* Aligne le texte et le toggle verticalement */
+        align-items: flex-start; /* Alignement à gauche */
+        padding: 10px 0; /* Réduit le padding */
+    }
+
+    .form-group .toggle {
+        margin-top: 5px; /* Ajoute un petit espace au-dessus du toggle */
+    }
+}
